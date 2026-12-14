@@ -4,9 +4,8 @@ Materiali per scrivere una nota di ricerca sul tocco genitoriale nelle interazio
 
 ## File
 
-- `capitolo_tesi_en.docx`: capitolo originale, in inglese
-- `capitolo_tesi_it.docx`: traduzione italiana
-- `linee_guida.pdf`: norme della rivista per i collaboratori
+- `capitolo_tesi.docx`: capitolo di tesi, traduzione italiana dall'originale inglese
+- `linee_guida.md`: linee guida della rivista, dal PDF delle norme e dal sito
 
 ## Stato
 
